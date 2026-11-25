@@ -10,13 +10,6 @@ export default [
     "sort_volume": 6
   },
   {
-    "name": "CoinEx",
-    "link": "https://www.coinex.com/en/exchange/xel-usdt",
-    "logo_img": "https://docs.xelis.io/exchanges/coinex_logo.webp",
-    "market_img": "https://docs.xelis.io/exchanges/coinex.webp",
-    "sort_volume": 3
-  },
-  {
     "name": "MEXC",
     "link": "https://www.mexc.com/exchange/XEL_USDT",
     "logo_img": "https://docs.xelis.io/exchanges/mexc_logo.webp",
