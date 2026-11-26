@@ -10,13 +10,6 @@ export default [
     "sort_volume": 6
   },
   {
-    "name": "MEXC",
-    "link": "https://www.mexc.com/exchange/XEL_USDT",
-    "logo_img": "https://docs.xelis.io/exchanges/mexc_logo.webp",
-    "market_img": "https://docs.xelis.io/exchanges/mexc.webp",
-    "sort_volume": 0
-  },
-  {
     "name": "SafeTrade",
     "link": "https://safetrade.com/exchange/XEL-USDT",
     "logo_img": "https://docs.xelis.io/exchanges/safetrade_logo.webp",
